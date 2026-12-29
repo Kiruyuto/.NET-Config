@@ -9,7 +9,7 @@ workflows:
     '.github/workflows/pr-management.yml':
         - 'actions/create-github-app-token@v3.5.0'
         - 'amannn/action-semantic-pull-request@v6.1.5'
-        - 'marocchino/sticky-pull-request-comment@v3.0.5'
+        - 'marocchino/sticky-pull-request-comment@v4.0.2'
     '.github/workflows/release.yml':
         - 'actions/attest@v4.2.2'
         - 'actions/checkout@v7.0.1'
@@ -48,9 +48,9 @@ dependencies:
         commit: 'sha1-27f1e904f8f8f51ba798e71484ab92895a74d0dc'
         owner_id: 16785467
         repo_id: 262236530
-    'marocchino/sticky-pull-request-comment@v3.0.5':
-        ref: 'v3.0.5'
-        commit: 'sha1-5770ad5eb8f42dd2c4f34da00c94c5381e49af88'
+    'marocchino/sticky-pull-request-comment@v4.0.2':
+        ref: 'v4.0.2'
+        commit: 'sha1-c3e6139e1aa911ef0265c0fbefdcf036f68acdfe'
         owner_id: 128431
         repo_id: 223043916
     'nuget/login@v1.2.0':
